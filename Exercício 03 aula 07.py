@@ -1,3 +1,4 @@
+#Escreva um programa que calcule e imprima o valor de S para os N primeiros termos, onde N é fornecido pelo usuário S + 2 + 5 + 8 + ⋯ ∗ N - 1
 n=int(input('coloque um valor para o N'))
 a=2
 b=3
